@@ -1,0 +1,2 @@
+# scipty-android-
+point na
